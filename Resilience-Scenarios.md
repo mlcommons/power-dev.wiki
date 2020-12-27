@@ -30,6 +30,6 @@ Here is a table of applicable recovery ways for each failure scenario.
   * 2 — The server should be able to store its state on a disc rather than in-memory. This would require a restart of the server.
 * ![ptd] Restart PTDaemon and reconnect to the analyzer.
 
-[restart]: https://via.placeholder.com/24/f00/000000?text=+
-[reconnect]: https://via.placeholder.com/24/edd/000000?text=+
-[ptd]: https://via.placeholder.com/24/0f0/000000?text=+
+[restart]: http://placehold.jp/24/f00/fff/24x24.png?text=+
+[reconnect]: http://placehold.jp/24/edd/fff/24x24.png?text=+
+[ptd]: http://placehold.jp/24/0f0/fff/24x24.png?text=+
